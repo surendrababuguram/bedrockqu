@@ -1,0 +1,25 @@
+Demo Query Examples:
+General Questions:
+"What is AWS Bedrock?"
+"Explain machine learning in simple terms"
+"What's the weather like today?" (general conversation)
+Code-Related:
+"Write a Python function to reverse a string"
+"Explain what boto3 is and how it's used"
+"Create a simple REST API example using Flask"
+Creative Tasks:
+"Write a short poem about technology"
+"Create a business email template for a product launch"
+"Suggest 5 creative app ideas"
+Analysis & Explanation:
+"Explain the difference between supervised and unsupervised learning"
+"What are the benefits of cloud computing?"
+"How does encryption work?"
+Problem Solving:
+"Help me debug this Python code: [paste code]"
+"What's the best way to optimize a slow database query?"
+"How can I improve my website's performance?"
+Data & Math:
+"Calculate the compound interest formula"
+"Explain statistical significance"
+"What's the difference between median and mean?"
